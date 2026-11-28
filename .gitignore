@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 .venv/
 __pycache__/
@@ -11,6 +12,21 @@ htmlcov/
 node_modules/
 dist/
 .vscode/
+=======
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+.vscode/
+>>>>>>> 8742aa5394cef65a9b159b0ca842bca06209e088
 
 # Local database (accounts and documents)
 backend/findwise.db
