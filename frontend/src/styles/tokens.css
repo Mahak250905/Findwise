@@ -1,0 +1,92 @@
+/*
+  Findwise design tokens.
+
+  Colour hierarchy (deliberate, not decorative):
+  - Ivory + paper carry every surface. Burgundy carries all text.
+  - Berry is the only action colour: buttons, links, focus, selection.
+  - Rose is for drawing only (threads, illustration, large marks), never small text.
+  - Peach, lavender, sage and blush are categorical tints, each with one job:
+      peach    = documents
+      lavender = concepts / terms
+      sage     = healthy, done, connected
+      blush    = matched text (search highlights)
+*/
+:root {
+  --ivory: #fff9f3;
+  --paper: #fffdf9;
+  --paper-edge: #f3e7da;
+  --peach: #f9dbbd;
+  --blush: #ffa5ab;
+  --rose: #da627d;
+  --berry: #a53860;
+  --burgundy: #450920;
+  --lavender: #e9e1f8;
+  --sage: #dce8d5;
+
+  --text: var(--burgundy);
+  --text-soft: #7a4a58;
+  --line: #ead9cc;
+  --line-strong: #d9c0b0;
+  --action: var(--berry);
+  --action-ink: var(--ivory);
+  --focus: var(--berry);
+
+  --peach-ink: #8a4b1c;
+  --sage-ink: #3e5a33;
+  --lavender-ink: #5b4686;
+
+  /* Type */
+  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --sans: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Scale: perfect fourth from 15px body */
+  --t-xs: 0.8125rem;   /* 13 */
+  --t-sm: 0.875rem;    /* 14 */
+  --t-base: 0.9375rem; /* 15 */
+  --t-md: 1.0625rem;   /* 17 */
+  --t-lg: 1.375rem;    /* 22 */
+  --t-xl: 1.875rem;    /* 30 */
+  --t-2xl: 2.5rem;     /* 40 */
+  --t-3xl: clamp(2.75rem, 6vw, 4.5rem);
+  --t-hero: clamp(3.25rem, 8.2vw, 7rem);
+
+  /* Space: 4px base */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+
+  /* Shape: radius follows hierarchy, not one value everywhere */
+  --r-paper: 2px;   /* documents, sheets */
+  --r-control: 6px; /* buttons, inputs */
+  --r-pill: 999px;  /* tags only */
+
+  /* Shadows: warm, layered, like paper resting on paper */
+  --shadow-paper: 0 1px 0 rgba(69, 9, 32, 0.04), 0 2px 6px -2px rgba(69, 9, 32, 0.08),
+    0 12px 24px -16px rgba(69, 9, 32, 0.14);
+  --shadow-lift: 0 1px 0 rgba(69, 9, 32, 0.05), 0 6px 14px -6px rgba(69, 9, 32, 0.14),
+    0 24px 40px -24px rgba(69, 9, 32, 0.22);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 220ms;
+
+  --rail-w: 232px;
+  --measure: 66ch;
+
+  /* Paper grain: a tiny inline SVG noise tile */
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .27 0 0 0 0 .04 0 0 0 0 .13 0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}
+:root[data-motion="reduce"] {
+  --dur: 0ms;
+}
