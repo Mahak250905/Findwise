@@ -1,0 +1,19 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+.vscode/
+
+# Local database (accounts and documents)
+backend/findwise.db
+
+# Downloaded embedding model (about 130 MB)
+backend/models/
